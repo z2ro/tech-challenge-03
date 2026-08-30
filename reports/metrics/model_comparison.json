@@ -1,0 +1,22 @@
+{
+  "split": {
+    "test_size": 0.2,
+    "random_state": 42,
+    "stratified": true
+  },
+  "previous": {
+    "vectorizer": "word TF-IDF (1,2), 20000 features",
+    "classifier": "LogisticRegression C=1.0 class_weight=balanced",
+    "accuracy": 0.5953797689884495,
+    "f1_macro": 0.574115828212352,
+    "onnx_improvement_percent": -7.559786127333942
+  },
+  "selected": {
+    "vectorizer": "char_wb TF-IDF (3,5), 30000 features",
+    "classifier": "LogisticRegression C=0.5 class_weight=balanced",
+    "accuracy": 0.64053202660133,
+    "f1_macro": 0.6221465210721258,
+    "onnx_improvement_percent": -14.608169007947764
+  },
+  "absolute_f1_gain": 0.04803069285977379
+}

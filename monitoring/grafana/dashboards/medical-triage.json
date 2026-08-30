@@ -1,0 +1,14 @@
+{
+  "annotations": {"list": []}, "editable": true, "graphTooltip": 1,
+  "panels": [
+    {"type":"timeseries","title":"Requests / second","id":1,"gridPos":{"h":8,"w":12,"x":0,"y":0},"targets":[{"expr":"sum(rate(http_requests_total[1m]))","legendFormat":"requests/s"}]},
+    {"type":"timeseries","title":"HTTP p95 latency","id":2,"gridPos":{"h":8,"w":12,"x":12,"y":0},"targets":[{"expr":"histogram_quantile(0.95, sum by (le) (rate(http_request_duration_seconds_bucket[5m])))","legendFormat":"p95 seconds"}]},
+    {"type":"timeseries","title":"Errors / second","id":3,"gridPos":{"h":8,"w":12,"x":0,"y":8},"targets":[{"expr":"sum(rate(http_request_errors_total[1m]))","legendFormat":"errors/s"}]},
+    {"type":"timeseries","title":"Predictions by class","id":4,"gridPos":{"h":8,"w":12,"x":12,"y":8},"targets":[{"expr":"sum by (prediction) (rate(model_predictions_total[1m]))","legendFormat":"{{prediction}}"}]},
+    {"type":"timeseries","title":"Model inference p95","id":5,"gridPos":{"h":8,"w":24,"x":0,"y":16},"targets":[{"expr":"histogram_quantile(0.95, sum by (le, backend) (rate(model_inference_duration_seconds_bucket[5m])))","legendFormat":"{{backend}}"}]}
+  ],
+  "refresh":"5s", "schemaVersion":41, "tags":["mlops","nlp"],
+  "templating":{"list":[]}, "time":{"from":"now-15m","to":"now"},
+  "title":"Medical Text Triage", "uid":"medical-triage", "version":1
+}
+

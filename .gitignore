@@ -1,0 +1,16 @@
+.venv/
+.venv-airflow/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+logs/
+airflow/logs/
+airflow/airflow.db
+airflow/webserver_config.py
+monitoring/grafana/data/
+.env
+.codex
+.agents
