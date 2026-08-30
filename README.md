@@ -211,6 +211,3 @@ manter o CI enxuto; a estrutura é testada no CI e a importação real é reprod
 Próximos passos: corpus anonimizado de triagem, threshold de abstenção, calibração, benchmark
 concorrente e promoção automática somente após quality gates e revisão humana.
 
-## Vídeo
-
-Roteiro STAR: [`docs/video_script.md`](docs/video_script.md).
